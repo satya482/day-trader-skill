@@ -35,6 +35,7 @@ def run(n):
             break
     if len(sessions)!=max(n,10) or sessions[0][0]!=day:
         raise ValueError('Check session dates')
+    (root/"sessions.txt").write_text("\n".join(d for d,_ in sessions[:10]))
     hits=[]
     skipped=[]
     for c in caps:

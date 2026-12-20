@@ -1,3 +1,11 @@
+# NSE intraday paper scanner
+
+[Setup, universe filters and scanner commands](SKILL.md)
+
+Use scanner.py for five-minute Kite Connect polling or CSV replay. The NSE workflow screens cash equities and evaluates long and short opening-range breaks with relative volume and VWAP. It sends no orders. The original US skills below are separate.
+
+---
+
 # The Day Trader skill
 
 11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.
